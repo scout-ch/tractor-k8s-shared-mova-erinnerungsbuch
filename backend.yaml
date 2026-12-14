@@ -133,7 +133,7 @@ spec:
                 name: backend
             - secretRef:
                 name: backend
-          image: ghcr.io/scout-ch/mova-erinnerungsbuch-backend:latest@sha256:783f3771656b766c4d9f61e5a63535897d5c756cf1944d16a623091ab9cbb313
+          image: ghcr.io/scout-ch/mova-erinnerungsbuch-backend:latest@sha256:a528a376711b7e5946bbc4657b87b1d50a24451847f87132965c5b81680172fc
           volumeMounts:
             - mountPath: /app/config/license.key
               name: craft-license
@@ -183,7 +183,7 @@ spec:
                 name: backend
             - secretRef:
                 name: backend
-          image: ghcr.io/scout-ch/mova-erinnerungsbuch-backend:latest@sha256:783f3771656b766c4d9f61e5a63535897d5c756cf1944d16a623091ab9cbb313
+          image: ghcr.io/scout-ch/mova-erinnerungsbuch-backend:latest@sha256:a528a376711b7e5946bbc4657b87b1d50a24451847f87132965c5b81680172fc
           volumeMounts:
             - mountPath: /app/config/license.key
               name: craft-license
