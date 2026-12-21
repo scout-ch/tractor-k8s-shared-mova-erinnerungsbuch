@@ -33,7 +33,7 @@ spec:
         - envFrom:
             - configMapRef:
                 name: frontend
-          image: ghcr.io/scout-ch/mova-erinnerungsbuch-frontend:latest@sha256:a8b716641d993a65960d2491c4076b5a9219908ea806432be6b978921f05dc4f
+          image: ghcr.io/scout-ch/mova-erinnerungsbuch-frontend:latest@sha256:57121b9447b86408829020b0f20139b3d589292607659f834fa9665417081aa1
           name: frontend
       restartPolicy: Always
 ---
